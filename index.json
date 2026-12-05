@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T02:05:11+00:00",
+ "updated": "2026-12-05T02:20:11+00:00",
  "generator": "historique.py v1.0 — séries publiées dans la branche orpheline `historique`, décrites par `meta` (07/10/2026)",
  "source": "binance (futures et spot) · deribit et coinbase via market-data.json · git (master, publications passées)",
  "branche": "historique",
@@ -45,11 +45,11 @@
     "series/positionnement/2026-11.csv",
     "series/positionnement/2026-12.csv"
    ],
-   "lignes": 6111,
-   "octets": 1014516,
+   "lignes": 6112,
+   "octets": 1014685,
    "periode": {
     "debut": "2026-10-02T11:18:18+00:00",
-    "fin": "2026-12-05T02:03:11+00:00"
+    "fin": "2026-12-05T02:18:11+00:00"
    },
    "trous": [],
    "trous_nombre": 0,
@@ -87,20 +87,14 @@
    "fichiers": [
     "series/open-interest-1h.csv"
    ],
-   "lignes": 1896,
-   "octets": 89470,
+   "lignes": 1897,
+   "octets": 89518,
    "periode": {
     "debut": "2026-09-17T02:00:00+00:00",
     "fin": "2026-12-05T02:00:00+00:00"
    },
-   "trous": [
-    {
-     "debut": "2026-12-05T00:00:00+00:00",
-     "fin": "2026-12-05T02:00:00+00:00",
-     "manquants": 1
-    }
-   ],
-   "trous_nombre": 1,
+   "trous": [],
+   "trous_nombre": 0,
    "trous_tronques": false,
    "controle": {
     "reference": "OI direct de la série positionnement, relevé le plus proche entre −5 et +10 min",
