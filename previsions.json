@@ -1,0 +1,306 @@
+{
+ "format": "previsions-1",
+ "updated": "2026-12-06T05:42Z",
+ "groupe": "2026-12-06",
+ "version_methode": "v1",
+ "marge_pct": 1,
+ "emis_utc": "2026-12-06T05:30Z",
+ "prix_emission": 44000,
+ "scenarios": [
+  {
+   "id": "P0163",
+   "rang": "1",
+   "groupe": "2026-12-06",
+   "emis_utc": "2026-12-06T05:30Z",
+   "fin_utc": "2026-12-07T05:20Z",
+   "horizon_h": 23.8236,
+   "prix_emission": 44000,
+   "forme": "range",
+   "cibles": [],
+   "invalidation": null,
+   "range": [
+    42500,
+    45500
+   ],
+   "marge_pct": 1,
+   "etiquettes": [
+    "structure",
+    "mur_carnet"
+   ],
+   "origines": {
+    "42500": "plus bas de la nuit (42 540 à 23:27 UTC)",
+    "45500": "clôture journalière du 04/12 (45 500)"
+   },
+   "enonce": "Range 42 500-45 500",
+   "version_methode": "v1",
+   "base_hasard_pct": 8,
+   "statut": "⏳",
+   "premier_ok": null,
+   "resolu_utc": null,
+   "note": null,
+   "touches_utc": [],
+   "invalidation_utc": null
+  },
+  {
+   "id": "P0164",
+   "rang": "2",
+   "groupe": "2026-12-06",
+   "emis_utc": "2026-12-06T05:30Z",
+   "fin_utc": "2026-12-07T05:20Z",
+   "horizon_h": 23.8224,
+   "prix_emission": 44000,
+   "forme": "chemin",
+   "cibles": [
+    43000,
+    42000
+   ],
+   "invalidation": 45000,
+   "range": null,
+   "marge_pct": 1,
+   "etiquettes": [
+    "structure"
+   ],
+   "origines": {
+    "43000": "mur d'achat du carnet à 43 000 (Samsara 05:18 UTC)",
+    "42000": "plus bas du krach (42 000 le 04/12 à 23:09 UTC), mur d'achat (Samsara 05:18 UTC)",
+    "45000": "plus haut du rebond du 05/12 après le plus bas de 13:09 (44 998 à 17:46 UTC), mur de vente à 45 000 (Samsara 05:18 UTC)"
+   },
+   "enonce": "Baisse d'abord vers 43000, puis retest de 42 000",
+   "version_methode": "v1",
+   "base_hasard_pct": 26.6,
+   "statut": "⏳",
+   "premier_ok": null,
+   "resolu_utc": null,
+   "note": null,
+   "touches_utc": [
+    null,
+    null
+   ],
+   "invalidation_utc": null
+  },
+  {
+   "id": "P0165",
+   "rang": "3",
+   "groupe": "2026-12-06",
+   "emis_utc": "2026-12-06T05:30Z",
+   "fin_utc": "2026-12-07T05:20Z",
+   "horizon_h": 23.8216,
+   "prix_emission": 43991,
+   "forme": "chemin",
+   "cibles": [
+    44980,
+    47500
+   ],
+   "invalidation": 43000,
+   "range": null,
+   "marge_pct": 1,
+   "etiquettes": [
+    "structure"
+   ],
+   "origines": {
+    "44980": "plus haut du rebond du 05/12 après le plus bas de 13:09 (44 998 à 17:46 UTC), mur de vente à 45 000 (Samsara 05:18 UTC)",
+    "47500": "plus bas de la séance du 04/12 (47 500 à 20:31 UTC)",
+    "43000": "mur d'achat du carnet à 43 000 (Samsara 05:18 UTC)"
+   },
+   "enonce": "Rebond d'abord vers 44980, puis 47 500",
+   "version_methode": "v1",
+   "base_hasard_pct": 16.2,
+   "statut": "⏳",
+   "premier_ok": null,
+   "resolu_utc": null,
+   "note": null,
+   "touches_utc": [
+    null,
+    null
+   ],
+   "invalidation_utc": null
+  }
+ ],
+ "precedents": [
+  {
+   "groupe": "2026-12-05",
+   "scenarios": [
+    {
+     "rang": "1",
+     "enonce": "Rebond d'abord vers 45 900, puis 48 000",
+     "statut": "❌",
+     "premier_ok": "non"
+    },
+    {
+     "rang": "2",
+     "enonce": "Range 43 000-47 500",
+     "statut": "❌",
+     "premier_ok": "bas"
+    },
+    {
+     "rang": "3",
+     "enonce": "Rechute d'abord vers 43 900, puis retest de 42 000",
+     "statut": "✅",
+     "premier_ok": "oui"
+    }
+   ]
+  },
+  {
+   "groupe": "2026-12-04",
+   "scenarios": [
+    {
+     "rang": "1",
+     "enonce": "Recassure vers 50600 (plus bas du 03/12) puis 49 000",
+     "statut": "❌",
+     "premier_ok": "non"
+    },
+    {
+     "rang": "2",
+     "enonce": "Retour vers 52 900 (clôture du 03/12) puis 54 500",
+     "statut": "❌",
+     "premier_ok": "oui"
+    },
+    {
+     "rang": "3",
+     "enonce": "Range 49 500-54 600 malgré l'emploi américain",
+     "statut": "❌",
+     "premier_ok": "bas"
+    }
+   ]
+  },
+  {
+   "groupe": "2026-12-03",
+   "scenarios": [
+    {
+     "rang": "1",
+     "enonce": "Baisse d'abord vers 56 100, invalidation 58 800",
+     "statut": "✅",
+     "premier_ok": "oui"
+    },
+    {
+     "rang": "2",
+     "enonce": "Range 56 100-58 800 jusqu'à demain matin",
+     "statut": "❌",
+     "premier_ok": "bas"
+    },
+    {
+     "rang": "3",
+     "enonce": "Rebond d'abord vers 58 800, invalidation 56 100",
+     "statut": "❌",
+     "premier_ok": "non"
+    }
+   ]
+  },
+  {
+   "groupe": "2026-12-02",
+   "scenarios": [
+    {
+     "rang": "1",
+     "enonce": "Range 58 700-61 500 jusqu'à demain matin",
+     "statut": "✅",
+     "premier_ok": null
+    },
+    {
+     "rang": "2",
+     "enonce": "Baisse d'abord vers 58 700, invalidation 61 500",
+     "statut": "✅",
+     "premier_ok": "oui"
+    },
+    {
+     "rang": "3",
+     "enonce": "Rebond d'abord vers 61 500, invalidation 58 700",
+     "statut": "❌",
+     "premier_ok": "non"
+    }
+   ]
+  },
+  {
+   "groupe": "2026-12-01",
+   "scenarios": [
+    {
+     "rang": "1",
+     "enonce": "Range 59 127-61 881 jusqu'à demain matin",
+     "statut": "✅",
+     "premier_ok": null
+    },
+    {
+     "rang": "2",
+     "enonce": "Baisse d'abord vers 59 127, invalidation 61 881",
+     "statut": "❌",
+     "premier_ok": "non"
+    },
+    {
+     "rang": "3",
+     "enonce": "Rebond d'abord vers 61 881, invalidation 59 127",
+     "statut": "✅",
+     "premier_ok": "oui"
+    }
+   ]
+  },
+  {
+   "groupe": "2026-11-30",
+   "scenarios": [
+    {
+     "rang": "1",
+     "enonce": "Range 58 792-61 707 jusqu'à demain matin",
+     "statut": "❌",
+     "premier_ok": "bas"
+    },
+    {
+     "rang": "2",
+     "enonce": "Baisse d'abord vers 58 792, invalidation 61 707",
+     "statut": "✅",
+     "premier_ok": "oui"
+    },
+    {
+     "rang": "3",
+     "enonce": "Rebond d'abord vers 61 707, invalidation 58 792",
+     "statut": "❌",
+     "premier_ok": "non"
+    }
+   ]
+  },
+  {
+   "groupe": "2026-11-29",
+   "scenarios": [
+    {
+     "rang": "1",
+     "enonce": "Range 58 103-60 769 jusqu'à demain matin",
+     "statut": "✅",
+     "premier_ok": null
+    },
+    {
+     "rang": "2",
+     "enonce": "Baisse d'abord vers 58 103, invalidation 60 769",
+     "statut": "✅",
+     "premier_ok": "oui"
+    },
+    {
+     "rang": "3",
+     "enonce": "Rebond d'abord vers 60 769, invalidation 58 103",
+     "statut": "❌",
+     "premier_ok": "non"
+    }
+   ]
+  }
+ ],
+ "bilan": {
+  "ordre": {
+   "matins": 44,
+   "reussis": 26,
+   "regle": "chemin le mieux classé avec invalidation, première zone touchée avant l'invalidation"
+  }
+ },
+ "statuts": {
+  "⏳": "en cours",
+  "✅": "réalisé",
+  "❌": "invalidé d'abord",
+  "◐": "partiel",
+  "⌛": "rien de touché",
+  "⚠": "ambigu"
+ },
+ "ampleur": {
+  "groupe": "2026-12-06",
+  "calcul_utc": "2026-12-06T05:31Z",
+  "debut_utc": "2026-12-06T05:00Z",
+  "fin_utc": "2026-12-07T05:00Z",
+  "typique_pct": 4.3,
+  "une_fois_sur_dix_pct": 10.4
+ },
+ "moments": []
+}
