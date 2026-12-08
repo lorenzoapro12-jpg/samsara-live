@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T07:05:04+00:00",
+ "updated": "2026-12-08T07:20:04+00:00",
  "generator": "historique.py v1.0 — séries publiées dans la branche orpheline `historique`, décrites par `meta` (07/10/2026)",
  "source": "binance (futures et spot) · deribit et coinbase via market-data.json · git (master, publications passées)",
  "branche": "historique",
@@ -9,14 +9,12 @@
   "funding": "ok",
   "open_interest_1h_controle": "ok",
   "open_interest_1h": "ok",
-  "long_short_1h": "error: HTTPError: HTTP Error 503: ",
+  "long_short_1h": "ok",
   "positionnement": "ok",
   "long_short_1h_controle": "ok",
   "index": "ok"
  },
- "errors": [
-  "long_short_1h: HTTPError: HTTP Error 503: "
- ],
+ "errors": [],
  "series": {
   "positionnement": {
    "libelle": "Positionnement — une ligne par publication de market-data.json",
@@ -47,11 +45,11 @@
     "series/positionnement/2026-11.csv",
     "series/positionnement/2026-12.csv"
    ],
-   "lignes": 6419,
-   "octets": 1066265,
+   "lignes": 6420,
+   "octets": 1066434,
    "periode": {
     "debut": "2026-10-02T11:18:18+00:00",
-    "fin": "2026-12-08T07:03:03+00:00"
+    "fin": "2026-12-08T07:18:04+00:00"
    },
    "trous": [],
    "trous_nombre": 0,
@@ -119,11 +117,11 @@
    "fichiers": [
     "series/long-short-1h.csv"
    ],
-   "lignes": 1974,
-   "octets": 84121,
+   "lignes": 1975,
+   "octets": 84158,
    "periode": {
     "debut": "2026-09-17T01:00:00+00:00",
-    "fin": "2026-12-08T06:00:00+00:00"
+    "fin": "2026-12-08T07:00:00+00:00"
    },
    "trous": [],
    "trous_nombre": 0,
