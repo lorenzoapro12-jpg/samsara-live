@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T03:10:40+00:00",
+ "updated": "2026-12-17T03:11:00+00:00",
  "generator": "publier_archives.py v2.1 — archives du VPS (carnet, liquidations, flux insiders, tables sol-radar ; OHLCV en annuel depuis le 14/10/2026)",
  "source": "collecteurs locaux (carnet Binance/Coinbase, liquidations Binance) · ~/.hermes/archive-insiders (Binance fapi 5m, OKX rubik et liquidations, Deribit surface d'options) · base sol-radar (lecture seule)",
  "branche": "historique",
@@ -9,7 +9,7 @@
   "copie": "2 fichier(s) copié(s)",
   "insiders_fichiers_volumineux": [
    "okx_liquidations-2026-11.jsonl.gz (1733574 o)",
-   "okx_liquidations-2026-12.jsonl.gz (1698321 o)"
+   "okx_liquidations-2026-12.jsonl.gz (1811987 o)"
   ],
   "insiders": "13 flux, 61 fichier(s), 13 fichier(s) écrit(s)",
   "sol_radar_periodes_closes_reecrites": "ohlcv_1w-2017.csv.gz, ohlcv_1w-2018.csv.gz, ohlcv_1w-2019.csv.gz, ohlcv_1w-2020.csv.gz, ohlcv_1w-2021.csv.gz, ohlcv_1w-2022.csv.gz, ohlcv_1w-2023.csv.gz, ohlcv_1w-2024.csv.gz",
@@ -67,11 +67,11 @@
     "series/archives/carnet-2026-W50.csv",
     "series/archives/carnet-2026-W51.csv"
    ],
-   "lignes": 2625,
-   "octets": 592964,
+   "lignes": 2913,
+   "octets": 658733,
    "periode": {
     "debut": "2026-12-07T00:04:23+00:00",
-    "fin": "2026-12-16T03:05:30+00:00"
+    "fin": "2026-12-17T03:08:12+00:00"
    },
    "cadence_s": 300
   },
@@ -90,14 +90,14 @@
     "series/archives/liquidations-binance-2026-11.csv",
     "series/archives/liquidations-binance-2026-12.csv"
    ],
-   "lignes": 85494,
-   "octets": 4656821,
+   "lignes": 87603,
+   "octets": 4771742,
    "periode": {
     "debut": "2026-11-01T00:04:56+00:00",
-    "fin": "2026-12-16T03:08:06+00:00"
+    "fin": "2026-12-17T03:10:48+00:00"
    },
    "cadence_s": null,
-   "avertissement": "fichier(s) au-delà de 1000000 octets : liquidations-binance-2026-11.csv (2432681 o), liquidations-binance-2026-12.csv (2224140 o) — un lecteur en clone partiel rapatrie le blob entier"
+   "avertissement": "fichier(s) au-delà de 1000000 octets : liquidations-binance-2026-11.csv (2432681 o), liquidations-binance-2026-12.csv (2339061 o) — un lecteur en clone partiel rapatrie le blob entier"
   },
   "insiders": {
    "binance_funding_8h": {
@@ -165,15 +165,15 @@
      {
       "chemin": "series/archives/insiders/binance_funding_8h/binance_funding_8h-2026-12.jsonl.gz",
       "debut": "2026-12-01T00:00:00+00:00",
-      "fin": "2026-12-16T00:00:00.001000+00:00",
-      "lignes": 46,
-      "octets": 579
+      "fin": "2026-12-17T00:00:00+00:00",
+      "lignes": 49,
+      "octets": 609
      }
     ],
-    "lignes": 738,
-    "octets": 8410,
+    "lignes": 741,
+    "octets": 8440,
     "debut": "2026-04-14T08:00:00.003000+00:00",
-    "fin": "2026-12-16T00:00:00.001000+00:00",
+    "fin": "2026-12-17T00:00:00+00:00",
     "colonnes": [
      "ts",
      "funding",
@@ -210,15 +210,15 @@
      {
       "chemin": "series/archives/insiders/binance_oi_5m/binance_oi_5m-2026-12.jsonl.gz",
       "debut": "2026-12-01T00:00:00+00:00",
-      "fin": "2026-12-16T02:55:00+00:00",
-      "lignes": 4356,
-      "octets": 106635
+      "fin": "2026-12-17T02:55:00+00:00",
+      "lignes": 4644,
+      "octets": 113671
      }
     ],
-    "lignes": 25849,
-    "octets": 595254,
+    "lignes": 26137,
+    "octets": 602290,
     "debut": "2026-09-26T04:15:00+00:00",
-    "fin": "2026-12-16T02:55:00+00:00",
+    "fin": "2026-12-17T02:55:00+00:00",
     "colonnes": [
      "ts",
      "btc",
@@ -257,15 +257,15 @@
      {
       "chemin": "series/archives/insiders/binance_premium/binance_premium-2026-12.jsonl.gz",
       "debut": "2026-12-01T00:00:34+00:00",
-      "fin": "2026-12-16T03:00:32.001000+00:00",
-      "lignes": 1453,
-      "octets": 49238
+      "fin": "2026-12-17T03:00:53+00:00",
+      "lignes": 1549,
+      "octets": 52512
      }
     ],
-    "lignes": 7613,
-    "octets": 252236,
+    "lignes": 7709,
+    "octets": 255510,
     "debut": "2026-09-27T21:52:22+00:00",
-    "fin": "2026-12-16T03:00:32.001000+00:00",
+    "fin": "2026-12-17T03:00:53+00:00",
     "colonnes": [
      "ts",
      "mark",
@@ -306,15 +306,15 @@
      {
       "chemin": "series/archives/insiders/binance_retails_5m/binance_retails_5m-2026-12.jsonl.gz",
       "debut": "2026-12-01T00:00:00+00:00",
-      "fin": "2026-12-16T02:55:00+00:00",
-      "lignes": 4356,
-      "octets": 58319
+      "fin": "2026-12-17T02:55:00+00:00",
+      "lignes": 4644,
+      "octets": 62255
      }
     ],
-    "lignes": 23313,
-    "octets": 296244,
+    "lignes": 23601,
+    "octets": 300180,
     "debut": "2026-09-26T04:15:00+00:00",
-    "fin": "2026-12-16T02:55:00+00:00",
+    "fin": "2026-12-17T02:55:00+00:00",
     "colonnes": [
      "ts",
      "btc",
@@ -353,15 +353,15 @@
      {
       "chemin": "series/archives/insiders/binance_taker_5m/binance_taker_5m-2026-12.jsonl.gz",
       "debut": "2026-12-01T00:00:00+00:00",
-      "fin": "2026-12-16T02:50:00+00:00",
-      "lignes": 4355,
-      "octets": 77136
+      "fin": "2026-12-17T02:50:00+00:00",
+      "lignes": 4643,
+      "octets": 82224
      }
     ],
-    "lignes": 23314,
-    "octets": 406038,
+    "lignes": 23602,
+    "octets": 411126,
     "debut": "2026-09-26T04:05:00+00:00",
-    "fin": "2026-12-16T02:50:00+00:00",
+    "fin": "2026-12-17T02:50:00+00:00",
     "colonnes": [
      "ts",
      "btc",
@@ -400,15 +400,15 @@
      {
       "chemin": "series/archives/insiders/binance_topls_5m/binance_topls_5m-2026-12.jsonl.gz",
       "debut": "2026-12-01T00:00:00+00:00",
-      "fin": "2026-12-16T02:55:00+00:00",
-      "lignes": 4356,
-      "octets": 59273
+      "fin": "2026-12-17T02:55:00+00:00",
+      "lignes": 4644,
+      "octets": 63201
      }
     ],
-    "lignes": 23313,
-    "octets": 306536,
+    "lignes": 23601,
+    "octets": 310464,
     "debut": "2026-09-26T04:15:00+00:00",
-    "fin": "2026-12-16T02:55:00+00:00",
+    "fin": "2026-12-17T02:55:00+00:00",
     "colonnes": [
      "ts",
      "btc",
@@ -447,15 +447,15 @@
      {
       "chemin": "series/archives/insiders/coinbase_1h/coinbase_1h-2026-12.jsonl.gz",
       "debut": "2026-12-01T00:00:00+00:00",
-      "fin": "2026-12-16T02:00:00+00:00",
-      "lignes": 363,
-      "octets": 6982
+      "fin": "2026-12-17T02:00:00+00:00",
+      "lignes": 387,
+      "octets": 7451
      }
     ],
-    "lignes": 2251,
-    "octets": 42612,
+    "lignes": 2275,
+    "octets": 43081,
     "debut": "2026-09-13T08:00:00+00:00",
-    "fin": "2026-12-16T02:00:00+00:00",
+    "fin": "2026-12-17T02:00:00+00:00",
     "colonnes": [
      "ts",
      "close",
@@ -493,15 +493,15 @@
      {
       "chemin": "series/archives/insiders/deribit_options_surface/deribit_options_surface-2026-12.jsonl.gz",
       "debut": "2026-12-01T00:00:37.238037+00:00",
-      "fin": "2026-12-16T03:00:34.458724+00:00",
-      "lignes": 1448,
-      "octets": 288967
+      "fin": "2026-12-17T03:00:54.955369+00:00",
+      "lignes": 1544,
+      "octets": 306815
      }
     ],
-    "lignes": 7588,
-    "octets": 1332532,
+    "lignes": 7684,
+    "octets": 1350380,
     "debut": "2026-09-27T21:53:03.712823+00:00",
-    "fin": "2026-12-16T03:00:34.458724+00:00",
+    "fin": "2026-12-17T03:00:54.955369+00:00",
     "colonnes": [
      "ts",
      "n_instruments",
@@ -550,15 +550,15 @@
      {
       "chemin": "series/archives/insiders/okx_funding_inverse_8h/okx_funding_inverse_8h-2026-12.jsonl.gz",
       "debut": "2026-12-01T00:00:00+00:00",
-      "fin": "2026-12-16T00:00:00+00:00",
-      "lignes": 46,
-      "octets": 745
+      "fin": "2026-12-17T00:00:00+00:00",
+      "lignes": 49,
+      "octets": 771
      }
     ],
-    "lignes": 338,
-    "octets": 4647,
+    "lignes": 341,
+    "octets": 4673,
     "debut": "2026-08-25T16:00:00+00:00",
-    "fin": "2026-12-16T00:00:00+00:00",
+    "fin": "2026-12-17T00:00:00+00:00",
     "colonnes": [
      "ts",
      "inst",
@@ -603,15 +603,15 @@
      {
       "chemin": "series/archives/insiders/okx_funding_swap_8h/okx_funding_swap_8h-2026-12.jsonl.gz",
       "debut": "2026-12-01T00:00:00+00:00",
-      "fin": "2026-12-16T00:00:00+00:00",
-      "lignes": 46,
-      "octets": 801
+      "fin": "2026-12-17T00:00:00+00:00",
+      "lignes": 49,
+      "octets": 848
      }
     ],
-    "lignes": 338,
-    "octets": 5237,
+    "lignes": 341,
+    "octets": 5284,
     "debut": "2026-08-25T16:00:00+00:00",
-    "fin": "2026-12-16T00:00:00+00:00",
+    "fin": "2026-12-17T00:00:00+00:00",
     "colonnes": [
      "ts",
      "inst",
@@ -649,15 +649,15 @@
      {
       "chemin": "series/archives/insiders/okx_liquidations/okx_liquidations-2026-12.jsonl.gz",
       "debut": "2026-12-01T00:04:13.156000+00:00",
-      "fin": "2026-12-16T02:46:48.833000+00:00",
-      "lignes": 58755,
-      "octets": 1698321
+      "fin": "2026-12-17T02:52:33.658000+00:00",
+      "lignes": 62670,
+      "octets": 1811987
      }
     ],
-    "lignes": 154129,
-    "octets": 4539588,
+    "lignes": 158044,
+    "octets": 4653254,
     "debut": "2026-09-27T14:48:28.470000+00:00",
-    "fin": "2026-12-16T02:46:48.833000+00:00",
+    "fin": "2026-12-17T02:52:33.658000+00:00",
     "colonnes": [
      "ts",
      "inst",
@@ -706,15 +706,15 @@
      {
       "chemin": "series/archives/insiders/okx_rubik_ls_1h/okx_rubik_ls_1h-2026-12.jsonl.gz",
       "debut": "2026-12-01T00:00:00+00:00",
-      "fin": "2026-12-16T02:00:00+00:00",
-      "lignes": 363,
-      "octets": 2785
+      "fin": "2026-12-17T02:00:00+00:00",
+      "lignes": 387,
+      "octets": 2970
      }
     ],
-    "lignes": 2621,
-    "octets": 19349,
+    "lignes": 2645,
+    "octets": 19534,
     "debut": "2026-08-28T22:00:00+00:00",
-    "fin": "2026-12-16T02:00:00+00:00",
+    "fin": "2026-12-17T02:00:00+00:00",
     "colonnes": [
      "ts",
      "ratio",
@@ -758,15 +758,15 @@
      {
       "chemin": "series/archives/insiders/okx_rubik_oi_1h/okx_rubik_oi_1h-2026-12.jsonl.gz",
       "debut": "2026-12-01T00:00:00+00:00",
-      "fin": "2026-12-16T02:00:00+00:00",
-      "lignes": 363,
-      "octets": 8974
+      "fin": "2026-12-17T02:00:00+00:00",
+      "lignes": 387,
+      "octets": 9564
      }
     ],
-    "lignes": 2621,
-    "octets": 63842,
+    "lignes": 2645,
+    "octets": 64432,
     "debut": "2026-08-28T22:00:00+00:00",
-    "fin": "2026-12-16T02:00:00+00:00",
+    "fin": "2026-12-17T02:00:00+00:00",
     "colonnes": [
      "ts",
      "oi",
@@ -850,15 +850,15 @@
      {
       "chemin": "series/archives/sol-radar/ohlcv_1d/ohlcv_1d-2026.csv.gz",
       "debut": "2026-01-01",
-      "fin": "2026-12-16",
-      "lignes": 1050,
-      "octets": 54477
+      "fin": "2026-12-17",
+      "lignes": 1053,
+      "octets": 54637
      }
     ],
-    "lignes": 6708,
-    "octets": 350849,
+    "lignes": 6711,
+    "octets": 351009,
     "debut": "2017-08-17",
-    "fin": "2026-12-16",
+    "fin": "2026-12-17",
     "colonnes": [
      "symbol",
      "date",
@@ -949,15 +949,15 @@
      {
       "chemin": "series/archives/sol-radar/ohlcv_4h/ohlcv_4h-2026.csv.gz",
       "debut": "2026-01-01 00:00:00",
-      "fin": "2026-12-16 00:00:00",
-      "lignes": 6285,
-      "octets": 307647
+      "fin": "2026-12-17 00:00:00",
+      "lignes": 6303,
+      "octets": 308592
      }
     ],
-    "lignes": 40212,
-    "octets": 2016798,
+    "lignes": 40230,
+    "octets": 2017743,
     "debut": "2017-08-17 04:00:00",
-    "fin": "2026-12-16 00:00:00",
+    "fin": "2026-12-17 00:00:00",
     "colonnes": [
      "symbol",
      "date",
@@ -994,7 +994,7 @@
       "debut": "2018-01-01",
       "fin": "2018-12-31",
       "lignes": 53,
-      "octets": 2525
+      "octets": 2528
      },
      {
       "chemin": "series/archives/sol-radar/ohlcv_1w/ohlcv_1w-2019.csv.gz",
@@ -1008,53 +1008,53 @@
       "debut": "2020-01-06",
       "fin": "2020-12-28",
       "lignes": 73,
-      "octets": 3412
+      "octets": 3416
      },
      {
       "chemin": "series/archives/sol-radar/ohlcv_1w/ohlcv_1w-2021.csv.gz",
       "debut": "2021-01-04",
       "fin": "2021-12-27",
       "lignes": 104,
-      "octets": 4756
+      "octets": 4765
      },
      {
       "chemin": "series/archives/sol-radar/ohlcv_1w/ohlcv_1w-2022.csv.gz",
       "debut": "2022-01-03",
       "fin": "2022-12-26",
       "lignes": 104,
-      "octets": 4556
+      "octets": 4566
      },
      {
       "chemin": "series/archives/sol-radar/ohlcv_1w/ohlcv_1w-2023.csv.gz",
       "debut": "2023-01-02",
       "fin": "2023-12-25",
       "lignes": 104,
-      "octets": 4478
+      "octets": 4479
      },
      {
       "chemin": "series/archives/sol-radar/ohlcv_1w/ohlcv_1w-2024.csv.gz",
       "debut": "2024-01-01",
       "fin": "2024-12-30",
       "lignes": 145,
-      "octets": 6344
+      "octets": 6346
      },
      {
       "chemin": "series/archives/sol-radar/ohlcv_1w/ohlcv_1w-2025.csv.gz",
       "debut": "2025-01-06",
       "fin": "2025-12-29",
       "lignes": 156,
-      "octets": 6783
+      "octets": 6781
      },
      {
       "chemin": "series/archives/sol-radar/ohlcv_1w/ohlcv_1w-2026.csv.gz",
       "debut": "2026-01-05",
       "fin": "2026-12-14",
       "lignes": 150,
-      "octets": 6332
+      "octets": 6321
      }
     ],
     "lignes": 961,
-    "octets": 42733,
+    "octets": 42749,
     "debut": "2017-08-14",
     "fin": "2026-12-14",
     "colonnes": [
@@ -1124,15 +1124,15 @@
      {
       "chemin": "series/archives/sol-radar/funding_rates/funding_rates-2026-12.csv.gz",
       "debut": "2026-12-01T00:30:58.765456+00:00",
-      "fin": "2026-12-16T00:31:24.296596+00:00",
-      "lignes": 273,
-      "octets": 10387
+      "fin": "2026-12-17T00:31:43.916833+00:00",
+      "lignes": 291,
+      "octets": 11124
      }
     ],
-    "lignes": 2624,
-    "octets": 81869,
+    "lignes": 2642,
+    "octets": 82606,
     "debut": "2026-05-31T15:33:32.357885+00:00",
-    "fin": "2026-12-16T00:31:24.296596+00:00",
+    "fin": "2026-12-17T00:31:43.916833+00:00",
     "colonnes": [
      "symbol",
      "timestamp",
@@ -1202,15 +1202,15 @@
      {
       "chemin": "series/archives/sol-radar/orderbook_snapshots/orderbook_snapshots-2026-12.csv.gz",
       "debut": "2026-12-01T00:30:59.024624+00:00",
-      "fin": "2026-12-16T00:31:24.594136+00:00",
-      "lignes": 273,
-      "octets": 24022
+      "fin": "2026-12-17T00:31:44.186186+00:00",
+      "lignes": 291,
+      "octets": 25573
      }
     ],
-    "lignes": 2624,
-    "octets": 227523,
+    "lignes": 2642,
+    "octets": 229074,
     "debut": "2026-05-31T15:33:32.604348+00:00",
-    "fin": "2026-12-16T00:31:24.594136+00:00",
+    "fin": "2026-12-17T00:31:44.186186+00:00",
     "colonnes": [
      "id",
      "symbol",
@@ -1271,15 +1271,15 @@
      {
       "chemin": "series/archives/sol-radar/gex_snapshots/gex_snapshots-2026-12.csv.gz",
       "debut": "2026-12-01T00:05:33.720819+00:00",
-      "fin": "2026-12-16T00:05:29.406895+00:00",
-      "lignes": 91,
-      "octets": 184397
+      "fin": "2026-12-17T00:05:49.214784+00:00",
+      "lignes": 97,
+      "octets": 196668
      }
     ],
-    "lignes": 810,
-    "octets": 1130212,
+    "lignes": 816,
+    "octets": 1142483,
     "debut": "2026-06-06T08:18:43.649275+00:00",
-    "fin": "2026-12-16T00:05:29.406895+00:00",
+    "fin": "2026-12-17T00:05:49.214784+00:00",
     "colonnes": [
      "id",
      "timestamp",
@@ -1341,15 +1341,15 @@
      {
       "chemin": "series/archives/sol-radar/coinbase_premium/coinbase_premium-2026-12.csv.gz",
       "debut": "2026-12-01T00:05:34.059001+00:00",
-      "fin": "2026-12-16T00:05:29.775359+00:00",
-      "lignes": 91,
-      "octets": 3302
+      "fin": "2026-12-17T00:05:49.598134+00:00",
+      "lignes": 97,
+      "octets": 3503
      }
     ],
-    "lignes": 811,
-    "octets": 28809,
+    "lignes": 817,
+    "octets": 29010,
     "debut": "2026-06-06T08:18:44.264294+00:00",
-    "fin": "2026-12-16T00:05:29.775359+00:00",
+    "fin": "2026-12-17T00:05:49.598134+00:00",
     "colonnes": [
      "id",
      "timestamp",
@@ -1411,15 +1411,15 @@
      {
       "chemin": "series/archives/sol-radar/macro_snapshots/macro_snapshots-2026-12.csv.gz",
       "debut": "2026-12-01 00:31:27",
-      "fin": "2026-12-16 00:31:25",
-      "lignes": 91,
-      "octets": 1468
+      "fin": "2026-12-17 00:31:45",
+      "lignes": 97,
+      "octets": 1573
      }
     ],
-    "lignes": 722,
-    "octets": 11134,
+    "lignes": 728,
+    "octets": 11239,
     "debut": "2026-06-29 20:24:54",
-    "fin": "2026-12-16 00:31:25",
+    "fin": "2026-12-17 00:31:45",
     "colonnes": [
      "id",
      "timestamp",
@@ -1482,15 +1482,15 @@
      {
       "chemin": "series/archives/sol-radar/signal_events/signal_events-2026-12.csv.gz",
       "debut": "2026-12-01T00:00:50.859692+00:00",
-      "fin": "2026-12-16T03:07:27.911585+00:00",
-      "lignes": 5044,
-      "octets": 149153
+      "fin": "2026-12-17T03:00:02.394753+00:00",
+      "lignes": 5328,
+      "octets": 157402
      }
     ],
-    "lignes": 69807,
-    "octets": 2090827,
+    "lignes": 70091,
+    "octets": 2099076,
     "debut": "2026-06-02T11:30:30.549748+00:00",
-    "fin": "2026-12-16T03:07:27.911585+00:00",
+    "fin": "2026-12-17T03:00:02.394753+00:00",
     "colonnes": [
      "id",
      "timestamp",
@@ -1508,7 +1508,7 @@
    }
   }
  },
- "total_octets": 13853279,
+ "total_octets": 14033637,
  "lecture": "l'index de la branche (`index.json` à la racine) décrit les séries de positionnement, funding et intérêt ouvert ; CE fichier décrit le sous-arbre `series/archives`, que l'autre n'énumère pas",
  "meta": {
   "decoupage": {
