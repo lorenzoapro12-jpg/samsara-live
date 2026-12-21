@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T15:35:09+00:00",
+ "updated": "2026-12-21T23:20:01+00:00",
  "generator": "historique.py v1.0 — séries publiées dans la branche orpheline `historique`, décrites par `meta` (07/10/2026)",
  "source": "binance (futures et spot) · deribit et coinbase via market-data.json · git (master, publications passées)",
  "branche": "historique",
@@ -45,20 +45,25 @@
     "series/positionnement/2026-11.csv",
     "series/positionnement/2026-12.csv"
    ],
-   "lignes": 6835,
-   "octets": 1136616,
+   "lignes": 6836,
+   "octets": 1136786,
    "periode": {
     "debut": "2026-10-02T11:18:18+00:00",
-    "fin": "2026-12-12T15:33:02+00:00"
+    "fin": "2026-12-21T23:18:01+00:00"
    },
    "trous": [
     {
      "debut": "2026-12-12T11:18:02+00:00",
      "fin": "2026-12-12T12:03:02+00:00",
      "manquants": 2
+    },
+    {
+     "debut": "2026-12-12T15:33:02+00:00",
+     "fin": "2026-12-21T23:18:01+00:00",
+     "manquants": 894
     }
    ],
-   "trous_nombre": 1,
+   "trous_nombre": 2,
    "trous_tronques": false
   },
   "funding": {
@@ -72,11 +77,11 @@
    "fichiers": [
     "series/funding.csv"
    ],
-   "lignes": 697,
-   "octets": 30809,
+   "lignes": 725,
+   "octets": 32046,
    "periode": {
     "debut": "2026-04-24T08:00:00+00:00",
-    "fin": "2026-12-12T08:00:00+00:00"
+    "fin": "2026-12-21T16:00:00+00:00"
    },
    "trous": [],
    "trous_nombre": 0,
@@ -93,11 +98,11 @@
    "fichiers": [
     "series/open-interest-1h.csv"
    ],
-   "lignes": 2078,
-   "octets": 98206,
+   "lignes": 2302,
+   "octets": 108958,
    "periode": {
     "debut": "2026-09-17T02:00:00+00:00",
-    "fin": "2026-12-12T15:00:00+00:00"
+    "fin": "2026-12-21T23:00:00+00:00"
    },
    "trous": [],
    "trous_nombre": 0,
@@ -123,11 +128,11 @@
    "fichiers": [
     "series/long-short-1h.csv"
    ],
-   "lignes": 2079,
-   "octets": 88006,
+   "lignes": 2303,
+   "octets": 101200,
    "periode": {
     "debut": "2026-09-17T01:00:00+00:00",
-    "fin": "2026-12-12T15:00:00+00:00"
+    "fin": "2026-12-21T23:00:00+00:00"
    },
    "trous": [],
    "trous_nombre": 0,
