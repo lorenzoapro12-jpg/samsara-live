@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T11:20:01+00:00",
+ "updated": "2026-12-28T11:35:01+00:00",
  "generator": "historique.py v1.0 — séries publiées dans la branche orpheline `historique`, décrites par `meta` (07/10/2026)",
  "source": "binance (futures et spot) · deribit et coinbase via market-data.json · git (master, publications passées)",
  "branche": "historique",
@@ -9,12 +9,14 @@
   "funding": "ok",
   "open_interest_1h_controle": "ok",
   "open_interest_1h": "ok",
-  "long_short_1h": "ok",
+  "long_short_1h": "error: HTTPError: HTTP Error 504: Gateway Time-out",
   "positionnement": "ok",
   "long_short_1h_controle": "ok",
   "index": "ok"
  },
- "errors": [],
+ "errors": [
+  "long_short_1h: HTTPError: HTTP Error 504: Gateway Time-out"
+ ],
  "series": {
   "positionnement": {
    "libelle": "Positionnement — une ligne par publication de market-data.json",
@@ -45,11 +47,11 @@
     "series/positionnement/2026-11.csv",
     "series/positionnement/2026-12.csv"
    ],
-   "lignes": 7331,
-   "octets": 1219556,
+   "lignes": 7332,
+   "octets": 1219721,
    "periode": {
     "debut": "2026-10-02T11:18:18+00:00",
-    "fin": "2026-12-28T11:18:01+00:00"
+    "fin": "2026-12-28T11:33:01+00:00"
    },
    "trous": [
     {
