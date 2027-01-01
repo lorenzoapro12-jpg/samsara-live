@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T07:50:01+00:00",
+ "updated": "2027-01-01T08:05:01+00:00",
  "generator": "historique.py v1.0 — séries publiées dans la branche orpheline `historique`, décrites par `meta` (07/10/2026)",
  "source": "binance (futures et spot) · deribit et coinbase via market-data.json · git (master, publications passées)",
  "branche": "historique",
@@ -46,11 +46,11 @@
     "series/positionnement/2026-12.csv",
     "series/positionnement/2027-01.csv"
    ],
-   "lignes": 7701,
-   "octets": 1281383,
+   "lignes": 7702,
+   "octets": 1281549,
    "periode": {
     "debut": "2026-10-02T11:18:18+00:00",
-    "fin": "2027-01-01T07:48:01+00:00"
+    "fin": "2027-01-01T08:03:02+00:00"
    },
    "trous": [
     {
@@ -83,11 +83,11 @@
    "fichiers": [
     "series/funding.csv"
    ],
-   "lignes": 756,
-   "octets": 33413,
+   "lignes": 757,
+   "octets": 33457,
    "periode": {
     "debut": "2026-04-24T08:00:00+00:00",
-    "fin": "2027-01-01T00:00:00+00:00"
+    "fin": "2027-01-01T08:00:00+00:00"
    },
    "trous": [],
    "trous_nombre": 0,
@@ -104,11 +104,11 @@
    "fichiers": [
     "series/open-interest-1h.csv"
    ],
-   "lignes": 2550,
-   "octets": 120862,
+   "lignes": 2551,
+   "octets": 120910,
    "periode": {
     "debut": "2026-09-17T02:00:00+00:00",
-    "fin": "2027-01-01T07:00:00+00:00"
+    "fin": "2027-01-01T08:00:00+00:00"
    },
    "trous": [],
    "trous_nombre": 0,
@@ -134,11 +134,11 @@
    "fichiers": [
     "series/long-short-1h.csv"
    ],
-   "lignes": 2551,
-   "octets": 111080,
+   "lignes": 2552,
+   "octets": 111117,
    "periode": {
     "debut": "2026-09-17T01:00:00+00:00",
-    "fin": "2027-01-01T07:00:00+00:00"
+    "fin": "2027-01-01T08:00:00+00:00"
    },
    "trous": [],
    "trous_nombre": 0,
