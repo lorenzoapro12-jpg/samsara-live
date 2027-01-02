@@ -1,0 +1,302 @@
+{
+ "format": "previsions-1",
+ "updated": "2027-01-02T05:36Z",
+ "groupe": "2027-01-02",
+ "version_methode": "v1",
+ "marge_pct": 1,
+ "emis_utc": "2027-01-02T05:29Z",
+ "prix_emission": 46819,
+ "scenarios": [
+  {
+   "id": "P0235",
+   "rang": "1",
+   "groupe": "2027-01-02",
+   "emis_utc": "2027-01-02T05:29Z",
+   "fin_utc": "2027-01-03T05:20Z",
+   "horizon_h": 23.8434,
+   "prix_emission": 46819,
+   "forme": "chemin",
+   "cibles": [
+    45840
+   ],
+   "invalidation": 47798,
+   "range": null,
+   "marge_pct": 1,
+   "etiquettes": [
+    "structure",
+    "mur_carnet"
+   ],
+   "origines": {
+    "45840": "mur acheteur du carnet à 46 000 (80 BTC, instantané de 05:18 UTC) dans la zone, sous le creux de la nuit (46 411 à 00:26 UTC)",
+    "47798": "creux du 28 au 30/12 cassés hier soir (47 676 à 47 736) dans la zone"
+   },
+   "enonce": "Baisse d'abord vers 45 840, invalidation 47 798",
+   "version_methode": "v1",
+   "base_hasard_pct": 47.4,
+   "statut": "⏳",
+   "premier_ok": null,
+   "resolu_utc": null,
+   "note": null,
+   "touches_utc": [
+    null
+   ],
+   "invalidation_utc": null
+  },
+  {
+   "id": "P0236",
+   "rang": "2",
+   "groupe": "2027-01-02",
+   "emis_utc": "2027-01-02T05:29Z",
+   "fin_utc": "2027-01-03T05:20Z",
+   "horizon_h": 23.8429,
+   "prix_emission": 46826,
+   "forme": "range",
+   "cibles": [],
+   "invalidation": null,
+   "range": [
+    45800,
+    47900
+   ],
+   "marge_pct": 1,
+   "etiquettes": [
+    "structure",
+    "mur_carnet"
+   ],
+   "origines": {
+    "45800": "sous le mur acheteur du carnet à 46 000 (80 BTC, instantané de 05:18 UTC)",
+    "47900": "au-dessus des creux du 28 au 30/12 cassés hier soir (47 676 à 47 736)"
+   },
+   "enonce": "Range 45 800-47 900",
+   "version_methode": "v1",
+   "base_hasard_pct": 64.6,
+   "statut": "⏳",
+   "premier_ok": null,
+   "resolu_utc": null,
+   "note": null,
+   "touches_utc": [],
+   "invalidation_utc": null
+  },
+  {
+   "id": "P0237",
+   "rang": "3",
+   "groupe": "2027-01-02",
+   "emis_utc": "2027-01-02T05:29Z",
+   "fin_utc": "2027-01-03T05:20Z",
+   "horizon_h": 23.8423,
+   "prix_emission": 46831,
+   "forme": "chemin",
+   "cibles": [
+    47798
+   ],
+   "invalidation": 45840,
+   "range": null,
+   "marge_pct": 1,
+   "etiquettes": [
+    "structure",
+    "mur_carnet"
+   ],
+   "origines": {
+    "47798": "creux du 28 au 30/12 cassés hier soir (47 676 à 47 736) dans la zone",
+    "45840": "mur acheteur du carnet à 46 000 (80 BTC, instantané de 05:18 UTC) dans la zone, sous le creux de la nuit (46 411 à 00:26 UTC)"
+   },
+   "enonce": "Hausse d'abord vers 47 798, invalidation 45 840",
+   "version_methode": "v1",
+   "base_hasard_pct": 50.8,
+   "statut": "⏳",
+   "premier_ok": null,
+   "resolu_utc": null,
+   "note": null,
+   "touches_utc": [
+    null
+   ],
+   "invalidation_utc": null
+  }
+ ],
+ "precedents": [
+  {
+   "groupe": "2027-01-01",
+   "scenarios": [
+    {
+     "rang": "1",
+     "enonce": "Range 48 100-50 200",
+     "statut": "❌",
+     "premier_ok": "bas"
+    },
+    {
+     "rang": "2",
+     "enonce": "Baisse d'abord vers 48 120, invalidation 50 190",
+     "statut": "✅",
+     "premier_ok": "oui"
+    },
+    {
+     "rang": "3",
+     "enonce": "Hausse d'abord vers 50 190, invalidation 48 120",
+     "statut": "❌",
+     "premier_ok": "non"
+    }
+   ]
+  },
+  {
+   "groupe": "2026-12-31",
+   "scenarios": [
+    {
+     "rang": "1",
+     "enonce": "Hausse d'abord vers 52 289, invalidation 50 130",
+     "statut": "❌",
+     "premier_ok": "non"
+    },
+    {
+     "rang": "2",
+     "enonce": "Range 50 000-52 500",
+     "statut": "❌",
+     "premier_ok": "bas"
+    },
+    {
+     "rang": "3",
+     "enonce": "Baisse d'abord vers 50 130, invalidation 52 289",
+     "statut": "✅",
+     "premier_ok": "oui"
+    }
+   ]
+  },
+  {
+   "groupe": "2026-12-30",
+   "scenarios": [
+    {
+     "rang": "1",
+     "enonce": "Range 47 500-49 850",
+     "statut": "❌",
+     "premier_ok": "haut"
+    },
+    {
+     "rang": "2",
+     "enonce": "Baisse d'abord vers 47 670, invalidation 49 715",
+     "statut": "❌",
+     "premier_ok": "non"
+    },
+    {
+     "rang": "3",
+     "enonce": "Hausse d'abord vers 49 715, invalidation 47 670",
+     "statut": "✅",
+     "premier_ok": "oui"
+    }
+   ]
+  },
+  {
+   "groupe": "2026-12-29",
+   "scenarios": [
+    {
+     "rang": "1",
+     "enonce": "Hausse d'abord vers 50 197, invalidation 48 140",
+     "statut": "❌",
+     "premier_ok": "non"
+    },
+    {
+     "rang": "2",
+     "enonce": "Range 47 950-50 350",
+     "statut": "✅",
+     "premier_ok": null
+    },
+    {
+     "rang": "3",
+     "enonce": "Baisse d'abord vers 48 140, invalidation 50 197",
+     "statut": "✅",
+     "premier_ok": "oui"
+    }
+   ]
+  },
+  {
+   "groupe": "2026-12-28",
+   "scenarios": [
+    {
+     "rang": "1",
+     "enonce": "Baisse d'abord vers 47 320, invalidation 49 360",
+     "statut": "✅",
+     "premier_ok": "oui"
+    },
+    {
+     "rang": "2",
+     "enonce": "Range 47 200-49 650",
+     "statut": "✅",
+     "premier_ok": null
+    },
+    {
+     "rang": "3",
+     "enonce": "Hausse d'abord vers 49 360, invalidation 47 320",
+     "statut": "❌",
+     "premier_ok": "non"
+    }
+   ]
+  },
+  {
+   "groupe": "2026-12-27",
+   "scenarios": [
+    {
+     "rang": "1",
+     "enonce": "Range 48 400-50 150",
+     "statut": "✅",
+     "premier_ok": null
+    },
+    {
+     "rang": "2",
+     "enonce": "Hausse d'abord vers 50 276, invalidation 48 200",
+     "statut": "✅",
+     "premier_ok": "oui"
+    },
+    {
+     "rang": "3",
+     "enonce": "Baisse d'abord vers 48 200, invalidation 50 276",
+     "statut": "❌",
+     "premier_ok": "non"
+    }
+   ]
+  },
+  {
+   "groupe": "2026-12-26",
+   "scenarios": [
+    {
+     "rang": "1",
+     "enonce": "Range 48 000-50 150",
+     "statut": "✅",
+     "premier_ok": null
+    },
+    {
+     "rang": "2",
+     "enonce": "Baisse d'abord vers 47 950, invalidation 50 011",
+     "statut": "❌",
+     "premier_ok": "non"
+    },
+    {
+     "rang": "3",
+     "enonce": "Hausse d'abord vers 50 011, invalidation 47 950",
+     "statut": "✅",
+     "premier_ok": "oui"
+    }
+   ]
+  }
+ ],
+ "bilan": {
+  "ordre": {
+   "matins": 68,
+   "reussis": 42,
+   "regle": "chemin le mieux classé avec invalidation, première zone touchée avant l'invalidation"
+  }
+ },
+ "statuts": {
+  "⏳": "en cours",
+  "✅": "réalisé",
+  "❌": "invalidé d'abord",
+  "◐": "partiel",
+  "⌛": "rien de touché",
+  "⚠": "ambigu"
+ },
+ "ampleur": {
+  "groupe": "2027-01-02",
+  "calcul_utc": "2027-01-02T05:29Z",
+  "debut_utc": "2027-01-02T05:00Z",
+  "fin_utc": "2027-01-03T05:00Z",
+  "typique_pct": 4.1,
+  "une_fois_sur_dix_pct": 10.4
+ },
+ "moments": []
+}
